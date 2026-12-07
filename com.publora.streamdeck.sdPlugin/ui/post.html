@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+	<head lang="en">
+		<title>Publora post settings</title>
+		<meta charset="utf-8" />
+		<script src="sdpi-components.js"></script>
+	</head>
+	<body>
+		<sdpi-item label="Post text">
+			<sdpi-textarea setting="text" rows="5" placeholder="I'm live! Come say hi"></sdpi-textarea>
+		</sdpi-item>
+		<sdpi-item label="Networks">
+			<sdpi-textfield setting="networks" placeholder="all connected, or e.g. linkedin x bluesky"></sdpi-textfield>
+		</sdpi-item>
+		<sdpi-item label="On press">
+			<sdpi-select setting="mode" default="draft">
+				<option value="draft">Save as draft in Publora</option>
+				<option value="now">Publish now</option>
+			</sdpi-select>
+		</sdpi-item>
+		<sdpi-item label="API key">
+			<sdpi-password setting="apiKey" global placeholder="sk_..."></sdpi-password>
+		</sdpi-item>
+		<sdpi-item label="">
+			<p style="font-size: 11px; opacity: 0.8; margin: 0">
+				Create a key at app.publora.com/dashboard/api. It is shared by all Publora keys. "Publish now" posts to
+				every selected account as soon as you press the key.
+			</p>
+		</sdpi-item>
+	</body>
+</html>

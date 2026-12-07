@@ -1,0 +1,49 @@
+{
+	"$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+	"Name": "Publora",
+	"Version": "1.0.0.0",
+	"Author": "Publora",
+	"Description": "Post to LinkedIn, X, Threads, Bluesky, Instagram, TikTok, YouTube, Facebook, Mastodon and Telegram from a Stream Deck key through Publora.",
+	"URL": "https://publora.com",
+	"SupportURL": "https://github.com/publora-team/streamdeck-publora/issues",
+	"Actions": [
+		{
+			"Name": "Post to Publora",
+			"UUID": "com.publora.streamdeck.post",
+			"Icon": "imgs/actions/post/icon",
+			"Tooltip": "Sends the text saved on this key to Publora, as a draft or published right away.",
+			"PropertyInspectorPath": "ui/post.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/post/key",
+					"TitleAlignment": "bottom"
+				}
+			]
+		}
+	],
+	"Category": "Publora",
+	"CategoryIcon": "imgs/plugin/category-icon",
+	"CodePath": "bin/plugin.js",
+	"Icon": "imgs/plugin/marketplace",
+	"SDKVersion": 3,
+	"Software": {
+		"MinimumVersion": "7.1"
+	},
+	"OS": [
+		{
+			"Platform": "mac",
+			"MinimumVersion": "12"
+		},
+		{
+			"Platform": "windows",
+			"MinimumVersion": "10"
+		}
+	],
+	"Nodejs": {
+		"Version": "24"
+	},
+	"UUID": "com.publora.streamdeck"
+}
